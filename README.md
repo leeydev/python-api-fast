@@ -1,3 +1,6 @@
+![GitHub](https://img.shields.io/github/license/leeydev/python-api-fast)
+![Version](https://img.shields.io/github/package-json/v/leeydev/python-api-fast)
+
 # python-api-fast
 
 Professional FastAPI Service built with Python.
